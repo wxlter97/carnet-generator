@@ -13,7 +13,7 @@ import { pasoValido } from './state/validacion';
 import { descargarProyecto, leerProyecto } from './utils/proyecto';
 
 const TOTAL_PASOS = 6;
-const PORTFOLIO_HOME_URL = 'https://home.wxlter.dev/';
+const PORTFOLIO_HOME_URL = 'https://wxlter.dev/';
 
 function App() {
   const { state, dispatch, reiniciarTodo, restaurarProyecto } = useWizard();
